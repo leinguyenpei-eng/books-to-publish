@@ -1,0 +1,98 @@
+RESEARCH NOTES ONLY — NOT BOOK TEXT
+Book: The No You Keep — A 14-Day Workbook to Stop People-Pleasing, Set Boundaries Without Guilt, and Say No Without Over-Explaining
+Author: Alexia Le
+Source group: YouTube checklist Group 1, links 1-10, topic "Setting boundaries"
+Date: 2026-11-14
+Method: Transcripts were fetched for all 10 videos (10/10 retrieved) and summarised here in the assistant's own words, in the role NotebookLM would play in the user's normal pipeline. Do NOT copy spoken words, personal stories, or scripts from these videos verbatim into the book. Rewrite every idea in the author's own voice, with the author's own examples and exercises.
+
+VERIFIED COVERAGE — read this first
+- Transcripts retrieved: 10/10
+- Fully verified as "hot" under the trend-bot standard (channel >=100k subs, >=50k views, >=1,000 views/day, published in the last 90 days, >=3 minutes, not a Short, not AI voice): 0/10
+- Reason: subscribers, views, views/day, publish date, and duration were NOT directly verified for these 10 videos in this step.
+- So treat all 10 as EVERGREEN RESEARCH ONLY, not as proof of a current trend.
+- Video 1 is from a channel called Mind Decoded, whose size was not verified — check it before counting it as a trusted large channel.
+- Videos 7 and 8 are long Nedra Tawwab interviews. The summaries below are based on their openings and on the framework Tawwab is known for; listen to the full interviews before using any specific claim from them in the book.
+
+SOURCES — GROUP 1
+1. How to Set Boundaries: The Psychology of Saying No — https://www.youtube.com/watch?v=2f8mqTLhMJU
+2. The radical power of saying no | Tanya Crawford | TEDxDeer Park Women — TEDx Talks — https://www.youtube.com/watch?v=5mrZSm5_aqk
+3. 3 ways to set boundaries (without saying "no") | Raluca Hancu | TEDxHeilbronn — TEDx Talks — https://www.youtube.com/watch?v=F2Zm1yx0Doo
+4. Setting a Boundary vs. A Power Struggle — Therapy in a Nutshell, Emma McAdam — https://www.youtube.com/watch?v=t6pqXxJrQ-o
+5. Boundaries for Anxious Folk — Therapy in a Nutshell, Emma McAdam — https://www.youtube.com/watch?v=j1qtIDK-p1A
+6. How to Set Boundaries That They Respect Part 3: Relationship Skills #7 — Therapy in a Nutshell, Emma McAdam — https://www.youtube.com/watch?v=bEpPnTOu3ew
+7. How Setting Boundaries Create Healthy Relationships | Nedra Tawwab — https://www.youtube.com/watch?v=Y3YxNaueCE4
+8. Set Boundaries, Find Peace with Nedra Tawwab | The Psychology Podcast — https://www.youtube.com/watch?v=M1D78eWMAWc
+9. 10 Boundary Practices to Go From Self-Abandoning to Empowered — Terri Cole — https://www.youtube.com/watch?v=iHsYUDSmBDo
+10. The 5 Foundational Boundaries for Epic Relationships — Terri Cole — https://www.youtube.com/watch?v=WhSJkshArt4
+
+PER-VIDEO RESEARCH SUMMARY — in own words
+
+1. Mind Decoded — the psychology of saying no
+Core idea: a boundary is a limit on how others may treat you, what you will do for others, and how much access they have to your time, energy, and resources. The video uses the image of property lines, or gates you control, rather than walls that keep everyone out. Leaving every gate open is what leads to exhaustion and resentment.
+Why saying no feels hard: the brain weighs a possible negative reaction more heavily than a possible positive outcome; people also fear conflict, and they assume help will be returned. The video argues the opposite — avoiding all conflict lets resentment build until the relationship breaks, and helping without limits tends to attract people who take without giving back.
+Practical framework in the video: (a) get clear first — a vague boundary cannot be enforced, a specific one can; (b) state it without a long justification, because each reason you give becomes something the other person can argue with; a short refusal followed by silence is presented as the skill to practise; (c) expect guilt and do not obey it — guilt is treated as a feeling produced by old conditioning, not as evidence that you did something wrong; (d) start with low-stakes refusals so the skill builds, then use it in harder relationships; (e) a boundary controls your own response, not the other person — you cannot force a co-worker to respect your time, but you can decide whether you answer outside work hours.
+Note for the book: this is the clearest source in the group for the book's central promise — keeping the no after it is said.
+
+2. Tanya Crawford, TEDx — the radical power of saying no
+Core idea: saying yes was praised as love, leadership, and support, until the yeses became heavy. The speaker describes dreading the phone ringing, because every call carried a new ask — from adult children, from organisations, from every role she held.
+Reframe: putting yourself first is not selfish. The word selfish, in this talk, has been used to pressure people — especially women — into always agreeing. The people with the greatest access to you are often the ones who experience your boundary as a betrayal, but a boundary is not a betrayal.
+Note for the book: useful as the emotional opening for Day 1-2 — the reader who is admired for never saying no, and is exhausted by it. Do not copy the speaker's personal stories; use the pattern (admired yeses, heavy yeses, dread of the next ask) as a prompt for the reader's own audit.
+
+3. Raluca Hancu, TEDx — three ways to say no without breaking connection
+Framework: three basic human needs — autonomy, competence, and relatedness — work like connected batteries. When one runs low, the others drop too, and a no that comes from an empty battery sounds like rejection. The talk offers three delivery methods that protect all three needs:
+(a) Choice boundary — offer a real choice inside the limit, so the other person keeps autonomy while the limit stays firm.
+(b) Yes with a condition — agree in principle, with a clear condition or timing, instead of a flat refusal.
+(c) Thinking invitation — ask a question that invites the other person to think, instead of giving a command. The talk notes that a child can hear hundreds of commands a day, and that commands shut cooperation down.
+Note for the book: this is the best source in the group for Day 7 (warm, short no) — how the no is delivered matters as much as the no itself. Every no also leaves an echo: it can build a wall, build fear, or build connection, depending on delivery.
+
+4. Emma McAdam — boundary vs. power struggle
+Core distinction: a boundary states what YOU will do; a power struggle tries to control what THE OTHER PERSON will do. "If you do that again, I will call the police" is presented as a boundary because the action belongs to the speaker. Trying to force the other person to stop, or to win the argument, is a power struggle.
+Note for the book: use this distinction in Day 4-6, when the reader writes their own boundary. Test every draft boundary with one question: who is doing the action in this sentence — me, or them?
+
+5. Emma McAdam — boundaries for anxious people
+Pattern described: anxious people often swing between two extremes — saying yes to everything until they are overwhelmed, then cutting people off or withdrawing completely. Clear, small boundaries are presented as the middle path, and as something that reduces anxiety over time rather than increasing it.
+Faulty beliefs challenged: (a) avoiding a boundary feels nice, but being kind is not the same as being nice — sometimes the kindest act is a firm limit, including with a child or a partner; (b) a boundary is not telling other people what they can and cannot do — it is a limit on what you control: your time, energy, body, emotions, and property. "You cannot talk to me that way" is a command you cannot enforce; "If you talk to me that way, I will hang up / not reply" is a boundary, because the action is yours.
+Three-level escalation in the video: (1) request — ask clearly, in I-statements, with empathy and room to negotiate; (2) firm limit — an if-then statement built on what you control; (3) enforce it by your own action when talking does not work.
+Note for the book: this maps directly onto Days 5-6 (delay rule, then a one-sentence no on safe ground) and Day 12 (what to do when the limit is tested).
+
+6. Emma McAdam — control, influence, and concern
+Framework: divide your impact into three circles — what you can control, what you can influence, and what you merely worry about. Most relationships are relationships of influence, not control, so trying to control the other person backfires.
+Practical guidance: put most of your effort into changing yourself and creating an environment of safety and trust, so the other person wants to cooperate. Seek solutions, not blame. Understand what the other person needs first. When a request or invitation does not work, use a firm if-then statement with a natural or logical consequence you can actually enforce. Force is reserved for keeping people safe.
+Note for the book: use the three circles in Day 4 (boundary map) — the reader sorts each situation into control / influence / concern before writing the boundary.
+
+7-8. Nedra Tawwab — Set Boundaries, Find Peace (two interviews)
+Shared framework: a lack of boundaries and assertiveness sits underneath most relationship problems. Boundaries are presented as expectations and needs, stated clearly, not as ultimatums or punishments. The interviews cover enmeshment (losing yourself inside a relationship), fear of setting boundaries, and the difference between porous boundaries (too open), rigid boundaries (too closed), and healthy ones.
+The book behind these interviews is organised around types of boundaries — physical, emotional, sexual, intellectual, financial, and time — and around scripts for work, family, and friendships. That structure is consistent with Terri Cole's five foundational boundaries in video 10, and the two sources agree that a boundary protects the relationship, not just the individual.
+Caution: the summaries above are based on the openings of two long interviews. Do not quote specific stories or claims from them in the book until the full interviews have been listened to.
+
+9. Terri Cole — 10 boundary practices, Boundary Boss Bill of Rights
+Core idea: high-functioning codependency looks competent from the outside — the person is capable, helpful, and reliable — but it runs on self-abandonment. Hyper-helping can itself cross other people's boundaries.
+Rights in the framework, paraphrased: you may change your mind; you may negotiate for your preferences, desires, and needs; you may express and honour your feelings, and you may also keep emotional privacy; you may decide who has the privilege of being close to you; you may communicate your boundaries, limits, and deal-breakers; you deserve to be cherished for who you are, not only for what you do.
+Practice suggested: start with small negotiations — for example, choosing where to eat when you always say "anything is fine" — because each small win builds confidence for bigger advocacy. Take an inventory of relationships: who energises you, who depletes you, and who you dread hearing from.
+Note for the book: this is the strongest source for Day 13 (ledger of small kept promises / self-trust) and for the Boundary List at the end of the book.
+
+10. Terri Cole — the 5 foundational boundaries
+Framework: five areas to define early in a relationship, or to repair in a long-term one:
+(a) physical — privacy, personal space, how affectionate you are comfortable being, including in public;
+(b) emotional — what you will and will not take responsibility for feeling, and asking for compassion before advice;
+(c) sexual — expectations around intimacy, what is and is not okay, and how to say so plainly;
+(d) intellectual — your ideas and opinions, and the right to disagree without being dismissed;
+(e) money / financial — how money is spent, shared, and talked about.
+Core claim: healthy love is boundaried love. Boundaries are not a block to deep relationships; they are a bridge to them, because they let the other person know who you actually are. Setting expectations early sets the other person up to succeed, instead of setting them up to fail by guessing.
+Note for the book: use these five areas as a checklist inside Day 4 (boundary map of 12 life areas) — the reader marks which of the five is thinnest for them.
+
+CROSS-VIDEO SYNTHESIS — what the group agrees on
+1. A boundary is about your own action, not about controlling the other person. Every source that gives a test uses some version of this.
+2. Clarity comes before communication. A vague boundary ("I need more respect") cannot be enforced; a specific one ("I do not answer work emails after 6pm") can.
+3. A short no, with no long justification, is a skill — and the justification is what invites negotiation.
+4. Guilt after a boundary is normal and expected. It is treated as old conditioning, not as proof of harm. The skill is to feel it and keep the boundary anyway.
+5. Start small, on safe ground, then move to harder relationships. Small wins build the ability to hold a boundary under pressure.
+6. Delivery matters. The same limit can land as rejection or as connection, depending on whether the other person keeps autonomy and dignity in how it is said.
+7. Boundaries protect the relationship, not just the individual. Several sources make this the reason a boundary is kind, not selfish.
+
+GAPS AND WHAT IS STILL MISSING
+- Groups 2-12 of the checklist (links 11-100) have not been summarised yet. This file covers Group 1 only.
+- No NotebookLM summary was used for this file. The user normally pastes links into NotebookLM by hand; this summary was produced from the fetched transcripts instead, so the user may want to paste Group 1 into NotebookLM as a cross-check before the book is written.
+- Videos 7 and 8 need a full listen before any specific claim from them is used.
+- Channel size, view counts, and publish dates for all 10 videos still need direct verification before any of them is described as "hot" or "trending".
+- The outline that follows from this group is in the-no-you-keep-outline.md, not in this file.
