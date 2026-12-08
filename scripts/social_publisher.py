@@ -1,1 +1,172 @@
-IiIiCnNvY2lhbF9wdWJsaXNoZXIucHkKRmFjZWJvb2sgcG9zdHM6IDUgdHlwZXMgw5cgRU4gKyBWSSA9IDEwIHBvc3RzIHRvdGFsLgpBdXRvLXBvc3QgdmlhIE1ldGEgR3JhcGggQVBJIGlmIEZCX1BBR0VfVE9LRU4gc2V0LApvdGhlcndpc2Ugc2F2ZSB0byBmaWxlIGZvciBtYW51YWwgY29weS1wYXN0ZS4KIiIiCgppbXBvcnQgb3MsIHJlcXVlc3RzLCB0aW1lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQoKQ0xBVURFX0tFWSAgPSBvcy5lbnZpcm9uLmdldCgiQU5USFJPUElDX0FQSV9LRVkiLCAiIikKRkJfVE9LRU4gICAgPSBvcy5lbnZpcm9uLmdldCgiRkJfUEFHRV9UT0tFTiIsICIiKQpGQl9QQUdFX0lEICA9IG9zLmVudmlyb24uZ2V0KCJGQl9QQUdFX0lEIiwgIiIpCk9VVFBVVF9ESVIgID0gUGF0aChfX2ZpbGVfXykucGFyZW50LnBhcmVudCAvICJvdXRwdXRzIgpPVVRQVVRfRElSLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKClBPU1RfVFlQRVMgPSB7CiAgICAibGF1bmNoIjogewogICAgICAgICJlbiI6ICJXcml0ZSBhIExBVU5DSCBhbm5vdW5jZW1lbnQgcG9zdC4gRXhjaXRlZCB0b25lLCBhbm5vdW5jZSB0aGUgYm9vayBpcyBub3cgbGl2ZSwgaW5jbHVkZSBwcmljZSBhbmQgYnV5IGxpbmtzLiBNYWtlIGl0IGZlZWwgbGlrZSBhIGNlbGVicmF0aW9uLiIsCiAgICAgICAgInZpIjogIlZp4bq/dCBwb3N0IExBVU5DSCBzw6FjaCBt4bubaS4gR2nhu41uZyBow6BvIGjhu6luZywgdGjDtG5nIGLDoW8gc8OhY2ggxJHDoyByYSBt4bqvdCwga8OobSBnacOhIHbDoCBsaW5rIG11YS4gVOG6oW8gY+G6o20gZ2nDoWMgbmjGsCDEg24gbeG7q25nLiIsCiAgICB9LAogICAgInRlYXNlIjogewogICAgICAgICJlbiI6ICJXcml0ZSBhIFRFQVNFUiBwb3N0LiBTaGFyZSAxIHN1cnByaXNpbmcgaW5zaWdodCBvciBjb3VudGVyaW50dWl0aXZlIHRpcCBmcm9tIHRoZSBib29rIHdpdGhvdXQgZ2l2aW5nIGV2ZXJ5dGhpbmcgYXdheS4gQnVpbGQgY3VyaW9zaXR5IGFuZCBtYWtlIHBlb3BsZSB3YW50IHRvIGtub3cgbW9yZS4iLAogICAgICAgICJ2aSI6ICJWaeG6v3QgcG9zdCBURUFTRVIuIENoaWEgc+G6uyAxIGluc2lnaHQgYuG6pXQgbmfhu50gaG/hurdjIG3hurlvIMSRaSBuZ8aw4bujYyBz4buRIMSRw7RuZyB04burIHPDoWNoIG3DoCBraMO0bmcgdGnhur90IGzhu5kgaOG6v3QuIFThuqFvIHPhu7EgdMOyIG3Dsi4iLAogICAgfSwKICAgICJ2YWx1ZSI6IHsKICAgICAgICAiZW4iOiAiV3JpdGUgYSBWQUxVRSBwb3N0LiBTaGFyZSAzLTUgYWN0aW9uYWJsZSB0aXBzIGZyb20gdGhlIGJvb2sgZm9yIGZyZWUuIEdlbnVpbmVseSBoZWxwZnVsIGNvbnRlbnQuIFNvZnQgQ1RBIGF0IGVuZDogJ1dhbnQgdGhlIGZ1bGwgZ3VpZGU/JyIsCiAgICAgICAgInZpIjogIlZp4bq/dCBwb3N0IEdJw4EgVFLhu4ouIENoaWEgc+G6uyAzLTUgdGlwcyB0aOG7sWMgdOG6vyB04burIHPDoWNoIG1p4buFbiBwaMOtLiBO4buZaSBkdW5nIHRo4bqtdCBz4buxIGjhu691IMOtY2guIEvhur90IGLhurFuZyBDVEEgbmjhurk6ICdNdeG7kW4gY8OzIMSR4bqneSDEkeG7pz8nIiwKICAgIH0sCiAgICAic3RvcnkiOiB7CiAgICAgICAgImVuIjogIldyaXRlIGEgU1RPUlkgcG9zdC4gVGVsbCBhIHJlbGF0YWJsZSBzdG9yeSBvZiBzb21lb25lIHN0cnVnZ2xpbmcgd2l0aCB0aGlzIHRvcGljIChjb3VsZCBiZSB0aGUgYXV0aG9yJ3Mgam91cm5leSksIHRoZW4gaG93IHRoZSBhcHByb2FjaCBpbiB0aGUgYm9vayBoZWxwZWQgdGhlbS4gRW1vdGlvbmFsLCBwZXJzb25hbC4iLAogICAgICAgICJ2aSI6ICJWaeG6v3QgcG9zdCBL4buCIENIVVnhu4ZOLiBL4buDIGPDonUgY2h1eeG7h24gZOG7hSByZWxhdGUgduG7gSBhaSDEkcOzIGfhurdwIGtow7Mga2jEg24gduG7m2kgY2jhu6cgxJHhu4EgbsOgeSAoY8OzIHRo4buDIGzDoCBow6BuaCB0csOsbmggY+G7p2EgdMOhYyBnaeG6oyksIHLhu5NpIGPDoWNoIHRp4bq/cCBj4bqtbiB0cm9uZyBzw6FjaCDEkcOjIGdpw7pwLiBD4bqjbSB4w7pjLCBjw6EgbmjDom4uIiwKICAgIH0sCiAgICAidXJnZW5jeSI6IHsKICAgICAgICAiZW4iOiAiV3JpdGUgYW4gVVJHRU5DWSBwb3N0LiBMYXN0IGNhbGwgZnJhbWluZy4gUmVtaW5kIHBlb3BsZSB3aGF0IHRoZXkncmUgbWlzc2luZyBvdXQgb24uIENvdWxkIG1lbnRpb24gbGltaXRlZCB0aW1lLCBvciBzaW1wbHkgJ3N0aWxsIGF2YWlsYWJsZSBmb3IgdGhvc2Ugd2hvIGhhdmVuJ3QgZ3JhYmJlZCBpdCB5ZXQnLiBOb3QgcHVzaHkg4oCUIHRob3VnaHRmdWwuIiwKICAgICAgICAidmkiOiAiVmnhur90IHBvc3QgVVJHRU5DWS4gTmjhuq9jIG5o4bufIGzhuqduIGN14buRaS4gTsOzaSB24buBIG5o4buvbmcgZ8OsIMSRYW5nIGLhu48gbOG7oS4gQ8OzIHRo4buDIGTDuW5nIGZyYW1pbmcgJ3bhuqtuIGPDsm4ga+G7i3AnLiBLaMO0bmcgYWdncmVzc2l2ZSDigJQgY2jDom4gdGjDoG5oLiIsCiAgICB9LAp9CgpTQ0hFRFVMRSA9IFsiRGF5IDEgKExhdW5jaCBkYXkpIiwgIkRheSAzIiwgIkRheSA1IChWYWx1ZSBib21iKSIsICJEYXkgOCAoU3RvcnkpIiwgIkRheSAxNCAoTGFzdCBwdXNoKSJdClBPU1RfT1JERVIgPSBbImxhdW5jaCIsICJ0ZWFzZSIsICJ2YWx1ZSIsICJzdG9yeSIsICJ1cmdlbmN5Il0KCgpkZWYgbG9nKG1zZyk6CiAgICBwcmludChmIlt7ZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoJyVIOiVNOiVTJyl9XSB7bXNnfSIsIGZsdXNoPVRydWUpCgoKZGVmIGNhbGxfYWkocHJvbXB0OiBzdHIpIC0+IHN0cjoKICAgICIiIkNsYXVkZSBBUEkgb25seSAoR2VtaW5pIHJlbW92ZWQpLiIiIgogICAgaWYgbm90IENMQVVERV9LRVk6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJObyBBTlRIUk9QSUNfQVBJX0tFWSBzZXQiKQogICAgciA9IHJlcXVlc3RzLnBvc3QoImh0dHBzOi8vYXBpLmFudGhyb3BpYy5jb20vdjEvbWVzc2FnZXMiLAogICAgICAgIGhlYWRlcnM9eyJ4LWFwaS1rZXkiOiBDTEFVREVfS0VZLCAiYW50aHJvcGljLXZlcnNpb24iOiAiMjAyMy0wNi0wMSIsCiAgICAgICAgICAgICAgICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIn0sCiAgICAgICAganNvbj17Im1vZGVsIjogImNsYXVkZS1oYWlrdS00LTUiLCAibWF4X3Rva2VucyI6IDEwMjQsCiAgICAgICAgICAgICAgIm1lc3NhZ2VzIjogW3sicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiBwcm9tcHR9XX0sCiAgICAgICAgdGltZW91dD02MCkKICAgIGRhdGEgPSByLmpzb24oKQogICAgaWYgImNvbnRlbnQiIGluIGRhdGE6CiAgICAgICAgcmV0dXJuIGRhdGFbImNvbnRlbnQiXVswXVsidGV4dCJdLnN0cmlwKCkKICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIkNsYXVkZSBBUEkgZXJyb3I6IHtkYXRhfSIpCgoKZGVmIGdlbmVyYXRlX3Bvc3RzKGNvbmZpZzogZGljdCwgYnV5X2xpbmtzOiBkaWN0KSAtPiBkaWN0OgogICAgdGl0bGUgICAgICAgPSBjb25maWcuZ2V0KCJ0aXRsZSIsICJVbnRpdGxlZCIpCiAgICBzdWJ0aXRsZSAgICA9IGNvbmZpZy5nZXQoInN1YnRpdGxlIiwgIiIpCiAgICBuaWNoZSAgICAgICA9IGNvbmZpZy5nZXQoIm5pY2hlIiwgIlNlbGYtaGVscCIpCiAgICBwcmljZV91c2QgICA9IGNvbmZpZy5nZXQoInByaWNlX3VzZCIsIDkuOTkpCiAgICBwcmljZV92bmQgICA9IGNvbmZpZy5nZXQoInByaWNlX3ZuZCIsIDI1MDAwMCkKICAgIGRlc2NyaXB0aW9uID0gY29uZmlnLmdldCgiZGVzY3JpcHRpb24iLCAiIikKICAgIGxpbmtzX3N0ciAgID0gIlxuIi5qb2luKGYi8J+UlyB7cH06IHt1fSIgZm9yIHAsIHUgaW4gYnV5X2xpbmtzLml0ZW1zKCkgaWYgdSkgb3IgIkxpbmsgY29taW5nIHNvb24iCgogICAgYWxsX3Bvc3RzID0ge30KICAgIGZvciBwb3N0X3R5cGUsIHRhc2tzIGluIFBPU1RfVFlQRVMuaXRlbXMoKToKICAgICAgICBhbGxfcG9zdHNbcG9zdF90eXBlXSA9IHt9CiAgICAgICAgZm9yIGxhbmcsIHRhc2sgaW4gdGFza3MuaXRlbXMoKToKICAgICAgICAgICAgbG9nKGYiICDinI0ge3Bvc3RfdHlwZX0gKHtsYW5nLnVwcGVyKCl9KS4uLiIpCiAgICAgICAgICAgIGxhbmdfbm90ZSA9ICJXcml0ZSBpbiBFbmdsaXNoLiIgaWYgbGFuZyA9PSAiZW4iIGVsc2UgIlZp4bq/dCBob8OgbiB0b8OgbiBi4bqxbmcgVGnhur9uZyBWaeG7h3QgdOG7sSBuaGnDqm4sIHRow6JuIHRoaeG7h24uIgogICAgICAgICAgICBwcmljZV9zdHIgPSBmIiR7cHJpY2VfdXNkfSIgaWYgbGFuZyA9PSAiZW4iIGVsc2UgZiJ7cHJpY2Vfdm5kOix9xJEiCgogICAgICAgICAgICBwcm9tcHQgPSBmIiIie2xhbmdfbm90ZX0KCkJvb2s6ICJ7dGl0bGV9IiDigJQge3N1YnRpdGxlfQpHZW5yZToge25pY2hlfSB8IFByaWNlOiB7cHJpY2Vfc3RyfQpEZXNjcmlwdGlvbjoge2Rlc2NyaXB0aW9ufQpCdXkgbGlua3M6CntsaW5rc19zdHJ9CgpUYXNrOiB7dGFza30KCkZhY2Vib29rIHBvc3QgcnVsZXM6Ci0gMTUwLTI1MCB3b3JkcwotIDItMyBlbW9qaXMgbWF4IChub3Qgb3ZlcmRvbmUpCi0gSW5jbHVkZSBib29rIHRpdGxlIG5hdHVyYWxseQotIEVuZCB3aXRoIGJ1eSBsaW5rCi0gU291bmQgbGlrZSBhIHJlYWwgaHVtYW4gc2hhcmluZyB2YWx1ZSwgTk9UIGEgc2FsZXMgYWQKLSBMaW5lIGJyZWFrcyBmb3IgcmVhZGFiaWxpdHkKCldyaXRlIHRoZSBwb3N0OiIiIgoKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgYWxsX3Bvc3RzW3Bvc3RfdHlwZV1bbGFuZ10gPSBjYWxsX2FpKHByb21wdCkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgbG9nKGYiICDimqAge3Bvc3RfdHlwZX0ve2xhbmd9IGZhaWxlZDoge2V9IikKICAgICAgICAgICAgICAgIGFsbF9wb3N0c1twb3N0X3R5cGVdW2xhbmddID0gZiJbR2VuZXJhdGlvbiBmYWlsZWQ6IHtlfV0iCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMikKCiAgICByZXR1cm4gYWxsX3Bvc3RzCgoKZGVmIHNhdmVfcG9zdHMocG9zdHM6IGRpY3QsIGNvbmZpZzogZGljdCkgLT4gUGF0aDoKICAgIHRpdGxlICAgID0gY29uZmlnLmdldCgidGl0bGUiLCAiVW50aXRsZWQiKQogICAgb3V0X3BhdGggPSBPVVRQVVRfRElSIC8gZiJ7dGl0bGV9X2ZhY2Vib29rX3Bvc3RzLnR4dCIKCiAgICBsaW5lcyA9IFsKICAgICAgICBmIvCfk5ogRkFDRUJPT0sgUE9TVFMg4oCUIHt0aXRsZX0iLAogICAgICAgIGYiR2VuZXJhdGVkOiB7ZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoJyVZLSVtLSVkICVIOiVNJyl9IiwKICAgICAgICAiPSIgKiA2MCwKICAgICAgICAiUG9zdCBzY2hlZHVsZTogMSBwb3N0IGV2ZXJ5IDItMyBkYXlzIHN0YXJ0aW5nIGxhdW5jaCBkYXkuIiwKICAgICAgICAiPSIgKiA2MCwgIiIsCiAgICBdCgogICAgZm9yIGksIHBvc3RfdHlwZSBpbiBlbnVtZXJhdGUoUE9TVF9PUkRFUik6CiAgICAgICAgZGF5ID0gU0NIRURVTEVbaV0gaWYgaSA8IGxlbihTQ0hFRFVMRSkgZWxzZSBmIlBvc3Qge2krMX0iCiAgICAgICAgbGluZXMgKz0gW2YiXG57J+KUgCcqNTB9IiwgZiJQT1NUIHtpKzF9IOKAlCB7ZGF5fSDigJQge3Bvc3RfdHlwZS51cHBlcigpfSIsIGYieyfilIAnKjUwfSIsCiAgICAgICAgICAgICAgICAgICJcbvCfh7rwn4e4IEVOR0xJU0g6IiwgcG9zdHMuZ2V0KHBvc3RfdHlwZSwge30pLmdldCgiZW4iLCAiW25vdCBnZW5lcmF0ZWRdIiksCiAgICAgICAgICAgICAgICAgICJcbvCfh7vwn4ezIFRJ4bq+TkcgVknhu4ZUOiIsIHBvc3RzLmdldChwb3N0X3R5cGUsIHt9KS5nZXQoInZpIiwgIltub3QgZ2VuZXJhdGVkXSIpLCAiIl0KCiAgICBvdXRfcGF0aC53cml0ZV90ZXh0KCJcbiIuam9pbihsaW5lcyksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBsb2coZiLinJMgRmFjZWJvb2sgcG9zdHM6IHtvdXRfcGF0aC5uYW1lfSIpCiAgICByZXR1cm4gb3V0X3BhdGgKCgpkZWYgcG9zdF90b19mYWNlYm9vayh0ZXh0OiBzdHIsIGltYWdlX3BhdGg6IFBhdGggPSBOb25lKSAtPiBib29sOgogICAgaWYgbm90IEZCX1RPS0VOIG9yIG5vdCBGQl9QQUdFX0lEOgogICAgICAgIHJldHVybiBGYWxzZQogICAgdHJ5OgogICAgICAgIGlmIGltYWdlX3BhdGggYW5kIGltYWdlX3BhdGguZXhpc3RzKCk6CiAgICAgICAgICAgIHdpdGggb3BlbihpbWFnZV9wYXRoLCAicmIiKSBhcyBmOgogICAgICAgICAgICAgICAgciA9IHJlcXVlc3RzLnBvc3QoZiJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MTkuMC97RkJfUEFHRV9JRH0vcGhvdG9zIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRhdGE9eyJtZXNzYWdlIjogdGV4dCwgImFjY2Vzc190b2tlbiI6IEZCX1RPS0VOfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbGVzPXsic291cmNlIjogZn0sIHRpbWVvdXQ9MzApCiAgICAgICAgZWxzZToKICAgICAgICAgICAgciA9IHJlcXVlc3RzLnBvc3QoZiJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MTkuMC97RkJfUEFHRV9JRH0vZmVlZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGpzb249eyJtZXNzYWdlIjogdGV4dCwgImFjY2Vzc190b2tlbiI6IEZCX1RPS0VOfSwgdGltZW91dD0zMCkKICAgICAgICByZXN1bHQgPSByLmpzb24oKQogICAgICAgIGlmICJpZCIgaW4gcmVzdWx0OgogICAgICAgICAgICBsb2coZiIgIOKckyBQb3N0ZWQgdG8gRmFjZWJvb2s6IHtyZXN1bHRbJ2lkJ119Iik7IHJldHVybiBUcnVlCiAgICAgICAgbG9nKGYiICDimqAgRmFjZWJvb2s6IHtyZXN1bHR9Iik7IHJldHVybiBGYWxzZQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIGxvZyhmIiAg4pqgIEZhY2Vib29rIEFQSToge2V9Iik7IHJldHVybiBGYWxzZQoKCmRlZiBydW5fc29jaWFsX3B1Ymxpc2hlcihjb25maWc6IGRpY3QsIGJ1eV9saW5rczogZGljdCA9IE5vbmUsIGNvdmVyX3BhdGg6IFBhdGggPSBOb25lKToKICAgIGlmIGJ1eV9saW5rcyBpcyBOb25lOgogICAgICAgIGJ1eV9saW5rcyA9IHt9CiAgICB0aXRsZSA9IGNvbmZpZy5nZXQoInRpdGxlIiwgIlVudGl0bGVkIikKICAgIGxvZyhmIlxu8J+TsSBGYWNlYm9vayBwb3N0czoge3RpdGxlfSIpCgogICAgcG9zdHMgPSBnZW5lcmF0ZV9wb3N0cyhjb25maWcsIGJ1eV9saW5rcykKICAgIHBvc3RzX2ZpbGUgPSBzYXZlX3Bvc3RzKHBvc3RzLCBjb25maWcpCgogICAgaWYgRkJfVE9LRU4gYW5kIEZCX1BBR0VfSUQ6CiAgICAgICAgbGF1bmNoX2VuID0gcG9zdHMuZ2V0KCJsYXVuY2giLCB7fSkuZ2V0KCJlbiIsICIiKQogICAgICAgIGlmIGxhdW5jaF9lbjoKICAgICAgICAgICAgbG9nKCIgIOKGkiBBdXRvLXBvc3RpbmcgbGF1bmNoIHBvc3QgdG8gRmFjZWJvb2suLi4iKQogICAgICAgICAgICBwb3N0X3RvX2ZhY2Vib29rKGxhdW5jaF9lbiwgY292ZXJfcGF0aCkKICAgIGVsc2U6CiAgICAgICAgbG9nKGYiICDihLkgTm8gRkIgdG9rZW4g4oCUIHBvc3RzIHNhdmVkIHRvIHtwb3N0c19maWxlLm5hbWV9IikKCiAgICByZXR1cm4gcG9zdHNfZmlsZQo=
+"""
+social_publisher.py
+Facebook posts: 5 types × EN + VI = 10 posts total.
+Auto-post via Meta Graph API if FB_PAGE_TOKEN set,
+otherwise save to file for manual copy-paste.
+"""
+
+import os, requests, time
+from pathlib import Path
+from datetime import datetime
+
+CLAUDE_KEY  = os.environ.get("ANTHROPIC_API_KEY", "")
+FB_TOKEN    = os.environ.get("FB_PAGE_TOKEN", "")
+FB_PAGE_ID  = os.environ.get("FB_PAGE_ID", "")
+OUTPUT_DIR  = Path(__file__).parent.parent / "outputs"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+POST_TYPES = {
+    "launch": {
+        "en": "Write a LAUNCH announcement post. Excited tone, announce the book is now live, include price and buy links. Make it feel like a celebration.",
+        "vi": "Viết post LAUNCH sách mới. Giọng hào hứng, thông báo sách đã ra mắt, kèm giá và link mua. Tạo cảm giác như ăn mừng.",
+    },
+    "tease": {
+        "en": "Write a TEASER post. Share 1 surprising insight or counterintuitive tip from the book without giving everything away. Build curiosity and make people want to know more.",
+        "vi": "Viết post TEASER. Chia sẻ 1 insight bất ngờ hoặc mẹo đi ngược số đông từ sách mà không tiết lộ hết. Tạo sự tò mò.",
+    },
+    "value": {
+        "en": "Write a VALUE post. Share 3-5 actionable tips from the book for free. Genuinely helpful content. Soft CTA at end: 'Want the full guide?'",
+        "vi": "Viết post GIÁ TRỊ. Chia sẻ 3-5 tips thực tế từ sách miễn phí. Nội dung thật sự hữu ích. Kết bằng CTA nhẹ: 'Muốn có đầy đủ?'",
+    },
+    "story": {
+        "en": "Write a STORY post. Tell a relatable story of someone struggling with this topic (could be the author's journey), then how the approach in the book helped them. Emotional, personal.",
+        "vi": "Viết post KỂ CHUYỆN. Kể câu chuyện dễ relate về ai đó gặp khó khăn với chủ đề này (có thể là hành trình của tác giả), rồi cách tiếp cận trong sách đã giúp. Cảm xúc, cá nhân.",
+    },
+    "urgency": {
+        "en": "Write an URGENCY post. Last call framing. Remind people what they're missing out on. Could mention limited time, or simply 'still available for those who haven't grabbed it yet'. Not pushy — thoughtful.",
+        "vi": "Viết post URGENCY. Nhắc nhở lần cuối. Nói về những gì đang bỏ lỡ. Có thể dùng framing 'vẫn còn kịp'. Không aggressive — chân thành.",
+    },
+}
+
+SCHEDULE = ["Day 1 (Launch day)", "Day 3", "Day 5 (Value bomb)", "Day 8 (Story)", "Day 14 (Last push)"]
+POST_ORDER = ["launch", "tease", "value", "story", "urgency"]
+
+
+def log(msg):
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def call_ai(prompt: str) -> str:
+    """Claude API only (Gemini removed)."""
+    if not CLAUDE_KEY:
+        raise RuntimeError("No ANTHROPIC_API_KEY set")
+    r = requests.post("https://api.anthropic.com/v1/messages",
+        headers={"x-api-key": CLAUDE_KEY, "anthropic-version": "2023-06-01",
+                 "content-type": "application/json"},
+        json={"model": "claude-haiku-4-5", "max_tokens": 1024,
+              "messages": [{"role": "user", "content": prompt}]},
+        timeout=60)
+    data = r.json()
+    if "content" in data:
+        return data["content"][0]["text"].strip()
+    raise RuntimeError(f"Claude API error: {data}")
+
+
+def generate_posts(config: dict, buy_links: dict) -> dict:
+    title       = config.get("title", "Untitled")
+    subtitle    = config.get("subtitle", "")
+    niche       = config.get("niche", "Self-help")
+    price_usd   = config.get("price_usd", 9.99)
+    price_vnd   = config.get("price_vnd", 250000)
+    description = config.get("description", "")
+    links_str   = "\n".join(f"🔗 {p}: {u}" for p, u in buy_links.items() if u) or "Link coming soon"
+
+    all_posts = {}
+    for post_type, tasks in POST_TYPES.items():
+        all_posts[post_type] = {}
+        for lang, task in tasks.items():
+            log(f"  ✍ {post_type} ({lang.upper()})...")
+            lang_note = "Write in English." if lang == "en" else "Viết hoàn toàn bằng Tiếng Việt tự nhiên, thân thiện."
+            price_str = f"${price_usd}" if lang == "en" else f"{price_vnd:,}đ"
+
+            prompt = f"""{lang_note}
+
+Book: "{title}" — {subtitle}
+Genre: {niche} | Price: {price_str}
+Description: {description}
+Buy links:
+{links_str}
+
+Task: {task}
+
+Facebook post rules:
+- 150-250 words
+- 2-3 emojis max (not overdone)
+- Include book title naturally
+- End with buy link
+- Sound like a real human sharing value, NOT a sales ad
+- Line breaks for readability
+
+Write the post:"""
+
+            try:
+                all_posts[post_type][lang] = call_ai(prompt)
+            except Exception as e:
+                log(f"  ⚠ {post_type}/{lang} failed: {e}")
+                all_posts[post_type][lang] = f"[Generation failed: {e}]"
+            time.sleep(2)
+
+    return all_posts
+
+
+def save_posts(posts: dict, config: dict) -> Path:
+    title    = config.get("title", "Untitled")
+    out_path = OUTPUT_DIR / f"{title}_facebook_posts.txt"
+
+    lines = [
+        f"📚 FACEBOOK POSTS — {title}",
+        f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M')}",
+        "=" * 60,
+        "Post schedule: 1 post every 2-3 days starting launch day.",
+        "=" * 60, "",
+    ]
+
+    for i, post_type in enumerate(POST_ORDER):
+        day = SCHEDULE[i] if i < len(SCHEDULE) else f"Post {i+1}"
+        lines += [f"\n{'─'*50}", f"POST {i+1} — {day} — {post_type.upper()}", f"{'─'*50}",
+                  "\n🇺🇸 ENGLISH:", posts.get(post_type, {}).get("en", "[not generated]"),
+                  "\n🇻🇳 TIẾNG VIỆT:", posts.get(post_type, {}).get("vi", "[not generated]"), ""]
+
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+    log(f"✓ Facebook posts: {out_path.name}")
+    return out_path
+
+
+def post_to_facebook(text: str, image_path: Path = None) -> bool:
+    if not FB_TOKEN or not FB_PAGE_ID:
+        return False
+    try:
+        if image_path and image_path.exists():
+            with open(image_path, "rb") as f:
+                r = requests.post(f"https://graph.facebook.com/v19.0/{FB_PAGE_ID}/photos",
+                                  data={"message": text, "access_token": FB_TOKEN},
+                                  files={"source": f}, timeout=30)
+        else:
+            r = requests.post(f"https://graph.facebook.com/v19.0/{FB_PAGE_ID}/feed",
+                              json={"message": text, "access_token": FB_TOKEN}, timeout=30)
+        result = r.json()
+        if "id" in result:
+            log(f"  ✓ Posted to Facebook: {result['id']}"); return True
+        log(f"  ⚠ Facebook: {result}"); return False
+    except Exception as e:
+        log(f"  ⚠ Facebook API: {e}"); return False
+
+
+def run_social_publisher(config: dict, buy_links: dict = None, cover_path: Path = None):
+    if buy_links is None:
+        buy_links = {}
+    title = config.get("title", "Untitled")
+    log(f"\n📱 Facebook posts: {title}")
+
+    posts = generate_posts(config, buy_links)
+    posts_file = save_posts(posts, config)
+
+    if FB_TOKEN and FB_PAGE_ID:
+        launch_en = posts.get("launch", {}).get("en", "")
+        if launch_en:
+            log("  → Auto-posting launch post to Facebook...")
+            post_to_facebook(launch_en, cover_path)
+    else:
+        log(f"  ℹ No FB token — posts saved to {posts_file.name}")
+
+    return posts_file
