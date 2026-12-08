@@ -1,1 +1,223 @@
-IiIiCmNvdmVyX2dlbmVyYXRvci5weQpU4buxIMSR4buZbmcgdOG6oW8gYsOsYSBzw6FjaCDEkeG6uXA6CjEuIENsYXVkZSB04bqhbyBwcm9tcHQgbcO0IHThuqMgaMOsbmgg4bqjbmggcGjDuSBo4bujcCB24bubaSBuaWNoZSAodGhhbSBraOG6o28gc3R5bGUpCjIuIFBpbGxvdyB04bqhbyBu4buBbiBncmFkaWVudCB0aGVvIG5pY2hlCiAgICh0csaw4bubYyDEkcOieSBkw7luZyBJbWFnZW4vR2VtaW5pIHNpbmgg4bqjbmggbuG7gW4g4oCUIMSRw6MgYuG7jyBraGkgY2h1eeG7g24gaOG6s24gc2FuZwogICBDbGF1ZGUgQVBJLCB2w6wgQ2xhdWRlIGtow7RuZyBjw7MgdMOtbmggbsSDbmcgc2luaCDhuqNuaDsgbuG7gW4gZ3JhZGllbnQgbMOgCiAgIMSRxrDhu51uZyBjaHXhuqluIGhp4buHbiB04bqhaSkKMy4gUGlsbG93IG92ZXJsYXkgdGl0bGUgKyBhdXRob3IgbMOqbiDhuqNuaCDihpIgYsOsYSBob8OgbiBjaOG7iW5oCiIiIgoKaW1wb3J0IG9zLCByZXF1ZXN0cywgdGV4dHdyYXAKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lCgp0cnk6CiAgICBmcm9tIFBJTCBpbXBvcnQgSW1hZ2UsIEltYWdlRHJhdywgSW1hZ2VGb250LCBJbWFnZUZpbHRlciwgSW1hZ2VFbmhhbmNlCiAgICBQSUxfT0sgPSBUcnVlCmV4Y2VwdCBJbXBvcnRFcnJvcjoKICAgIFBJTF9PSyA9IEZhbHNlCgpDTEFVREVfS0VZICAgPSBvcy5lbnZpcm9uLmdldCgiQU5USFJPUElDX0FQSV9LRVkiLCAiIikKQ0xBVURFX01PREVMID0gImNsYXVkZS1zb25uZXQtNC02IgpPVVRQVVRfRElSID0gUGF0aChfX2ZpbGVfXykucGFyZW50LnBhcmVudCAvICJvdXRwdXRzIgpPVVRQVVRfRElSLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKCiMgS0RQIGVib29rIGNvdmVyOiAyNTYww5cxNjAwIHB4ICgxLjY6MSByYXRpbykg4oCUIEFtYXpvbiByZWNvbW1lbmRlZApDT1ZFUl9XLCBDT1ZFUl9IID0gMTYwMCwgMjU2MAoKTklDSEVfU1RZTEUgPSB7CiAgICAiU2VsZi1oZWxwIjogICAgIndhcm0gZ29sZGVuIHN1bnJpc2UgbGlnaHQsIGNsZWFuIG1pbmltYWwsIHNvZnQgYm9rZWgsIGluc3BpcmF0aW9uYWwsIHByb2Zlc3Npb25hbCBib29rIGNvdmVyIGJhY2tncm91bmQiLAogICAgIkJ1c2luZXNzIjogICAgICJkYXJrIG5hdnkgYmx1ZSwgZ2VvbWV0cmljIHBhdHRlcm5zLCBjb3Jwb3JhdGUgbWluaW1hbCwgc2hhcnAgbGluZXMsIHByZW1pdW0gdGV4dHVyZSIsCiAgICAiRmluYW5jZSI6ICAgICAgImRlZXAgZ3JlZW4gd2l0aCBnb2xkIGFjY2VudHMsIHN1YnRsZSBkb2xsYXIvZ3Jvd3RoIG1vdGlmcywgbHV4dXJ5IG1pbmltYWwiLAogICAgIkhlYWx0aCI6ICAgICAgICJmcmVzaCBncmVlbiBuYXR1cmUsIGNsZWFuIHdoaXRlIHNwYWNlLCBjYWxtIHdlbGxuZXNzIHNwYSBhdG1vc3BoZXJlIiwKICAgICJIb3ctdG8iOiAgICAgICAiYnJpZ2h0IGNsZWFuIHdvcmtzcGFjZSwgdG9vbHMgb3IgaGFuZHMgd29ya2luZywgY2xlYXIgZm9jdXNlZCBjb21wb3NpdGlvbiIsCiAgICAiZGVmYXVsdCI6ICAgICAgImFic3RyYWN0IHByb2Zlc3Npb25hbCBncmFkaWVudCwgY2xlYW4gbWluaW1hbCwgYm9vayBjb3ZlciBiYWNrZ3JvdW5kIiwKfQoKCmRlZiBsb2cobXNnKToKICAgIHByaW50KGYiW3tkYXRldGltZS5ub3coKS5zdHJmdGltZSgnJUg6JU06JVMnKX1dIHttc2d9IiwgZmx1c2g9VHJ1ZSkKCgpkZWYgZ2VuZXJhdGVfY292ZXJfcHJvbXB0KHRpdGxlOiBzdHIsIG5pY2hlOiBzdHIpIC0+IHN0cjoKICAgICIiIkTDuW5nIENsYXVkZSDEkeG7gyB04bqhbyBwcm9tcHQgbcO0IHThuqMgYsOsYSAoZMO5bmcgbMOgbSB0aGFtIGto4bqjbyBzdHlsZSBjaG8gYsOsYSkiIiIKICAgIHN0eWxlID0gTklDSEVfU1RZTEUuZ2V0KG5pY2hlLCBOSUNIRV9TVFlMRVsiZGVmYXVsdCJdKQogICAgcHJvbXB0ID0gZiIiIkNyZWF0ZSBhIGRldGFpbGVkIGltYWdlIGdlbmVyYXRpb24gcHJvbXB0IGZvciBhIHByb2Zlc3Npb25hbCBib29rIGNvdmVyIGJhY2tncm91bmQuCkJvb2sgdGl0bGU6ICJ7dGl0bGV9IgpHZW5yZS9uaWNoZToge25pY2hlfQpTdHlsZSByZWZlcmVuY2U6IHtzdHlsZX0KClJlcXVpcmVtZW50czoKLSBOTyB0ZXh0IGluIHRoZSBpbWFnZQotIEZ1bGwgYmxlZWQgYmFja2dyb3VuZCBvbmx5IChubyBib3JkZXJzKQotIENpbmVtYXRpYyBsaWdodGluZwotIFByZW1pdW0sIHB1Ymxpc2hhYmxlIHF1YWxpdHkKLSBTdWl0YWJsZSBhcyBiYWNrZ3JvdW5kIGZvciB3aGl0ZSB0ZXh0IG92ZXJsYXkKClJldHVybiBPTkxZIHRoZSBpbWFnZSBwcm9tcHQsIG1heCAxMDAgd29yZHMsIG5vIGV4cGxhbmF0aW9uLiIiIgoKICAgIHIgPSByZXF1ZXN0cy5wb3N0KAogICAgICAgICJodHRwczovL2FwaS5hbnRocm9waWMuY29tL3YxL21lc3NhZ2VzIiwKICAgICAgICBoZWFkZXJzPXsKICAgICAgICAgICAgIngtYXBpLWtleSI6IENMQVVERV9LRVksCiAgICAgICAgICAgICJhbnRocm9waWMtdmVyc2lvbiI6ICIyMDIzLTA2LTAxIiwKICAgICAgICAgICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgICB9LAogICAgICAgIGpzb249eyJtb2RlbCI6IENMQVVERV9NT0RFTCwgIm1heF90b2tlbnMiOiAzMDAsICJ0ZW1wZXJhdHVyZSI6IDAuOSwKICAgICAgICAgICAgICAibWVzc2FnZXMiOiBbeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IHByb21wdH1dfSwKICAgICAgICB0aW1lb3V0PTMwCiAgICApCiAgICByLnJhaXNlX2Zvcl9zdGF0dXMoKQogICAgcmV0dXJuIHIuanNvbigpWyJjb250ZW50Il1bMF1bInRleHQiXS5zdHJpcCgpCgoKZGVmIGNyZWF0ZV9ncmFkaWVudF9iYWNrZ3JvdW5kKG5pY2hlOiBzdHIpIC0+IEltYWdlLkltYWdlOgogICAgIiIiVOG6oW8gZ3JhZGllbnQgbuG7gW4gdGhlbyBuaWNoZSAoxJHGsOG7nW5nIGNodeG6qW4gY2hvIGLDrGEgaGnhu4duIHThuqFpKSIiIgogICAgaW1nID0gSW1hZ2UubmV3KCJSR0IiLCAoQ09WRVJfVywgQ09WRVJfSCkpCiAgICBkcmF3ID0gSW1hZ2VEcmF3LkRyYXcoaW1nKQoKICAgIGdyYWRpZW50cyA9IHsKICAgICAgICAiU2VsZi1oZWxwIjogIFsoMjU1LCAxODAsIDUwKSwgICgyMDAsIDgwLCAyMCldLAogICAgICAgICJCdXNpbmVzcyI6ICAgWygxNSwgMjUsIDYwKSwgICAgKDQwLCA4MCwgMTYwKV0sCiAgICAgICAgIkZpbmFuY2UiOiAgICBbKDEwLCA1MCwgMzApLCAgICAoMzAsIDEyMCwgNjApXSwKICAgICAgICAiSGVhbHRoIjogICAgIFsoNDAsIDE2MCwgMTAwKSwgICgyMCwgODAsIDYwKV0sCiAgICAgICAgIkhvdy10byI6ICAgICBbKDUwLCAxMjAsIDIwMCksICAoMjAsIDYwLCAxNDApXSwKICAgICAgICAiZGVmYXVsdCI6ICAgIFsoMzAsIDMwLCA2MCksICAgICg4MCwgNDAsIDEyMCldLAogICAgfQogICAgYzEsIGMyID0gZ3JhZGllbnRzLmdldChuaWNoZSwgZ3JhZGllbnRzWyJkZWZhdWx0Il0pCgogICAgZm9yIHkgaW4gcmFuZ2UoQ09WRVJfSCk6CiAgICAgICAgdCA9IHkgLyBDT1ZFUl9ICiAgICAgICAgciA9IGludChjMVswXSArIChjMlswXSAtIGMxWzBdKSAqIHQpCiAgICAgICAgZyA9IGludChjMVsxXSArIChjMlsxXSAtIGMxWzFdKSAqIHQpCiAgICAgICAgYiA9IGludChjMVsyXSArIChjMlsyXSAtIGMxWzJdKSAqIHQpCiAgICAgICAgZHJhdy5saW5lKFsoMCwgeSksIChDT1ZFUl9XLCB5KV0sIGZpbGw9KHIsIGcsIGIpKQoKICAgIHJldHVybiBpbWcKCgpkZWYgZ2V0X2ZvbnQoc2l6ZTogaW50LCBib2xkOiBib29sID0gRmFsc2UpOgogICAgIiIiTOG6pXkgZm9udCDigJQgZmFsbGJhY2sgduG7gSBkZWZhdWx0IG7hur91IGtow7RuZyBjw7MgZm9udCBmaWxlIiIiCiAgICBmb250X3BhdGhzID0gWwogICAgICAgIGYiL3Vzci9zaGFyZS9mb250cy90cnVldHlwZS9saWJlcmF0aW9uL0xpYmVyYXRpb25TYW5zLXsnQm9sZCcgaWYgYm9sZCBlbHNlICdSZWd1bGFyJ30udHRmIiwKICAgICAgICBmIi91c3Ivc2hhcmUvZm9udHMvdHJ1ZXR5cGUvZGVqYXZ1L0RlamFWdVNhbnMteydCb2xkJyBpZiBib2xkIGVsc2UgJyd9LnR0ZiIsCiAgICAgICAgIi91c3Ivc2hhcmUvZm9udHMvdHJ1ZXR5cGUvZnJlZWZvbnQvRnJlZVNhbnNCb2xkLnR0ZiIsCiAgICBdCiAgICBmb3IgcGF0aCBpbiBmb250X3BhdGhzOgogICAgICAgIGlmIFBhdGgocGF0aCkuZXhpc3RzKCk6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHJldHVybiBJbWFnZUZvbnQudHJ1ZXR5cGUocGF0aCwgc2l6ZSkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICByZXR1cm4gSW1hZ2VGb250LmxvYWRfZGVmYXVsdCgpCgoKZGVmIG92ZXJsYXlfdGV4dChpbWc6IEltYWdlLkltYWdlLCB0aXRsZTogc3RyLCBzdWJ0aXRsZTogc3RyLCBhdXRob3I6IHN0ciwgbmljaGU6IHN0cikgLT4gSW1hZ2UuSW1hZ2U6CiAgICAiIiJPdmVybGF5IHRpdGxlICsgYXV0aG9yIGzDqm4g4bqjbmggdGhlbyBLRFAgbGF5b3V0IMSR4bq5cCIiIgogICAgaW1nID0gaW1nLnJlc2l6ZSgoQ09WRVJfVywgQ09WRVJfSCksIEltYWdlLkxBTkNaT1MpCgogICAgIyBEYXJrZW5lZCBvdmVybGF5IMSR4buDIGNo4buvIGThu4UgxJHhu41jCiAgICBvdmVybGF5ID0gSW1hZ2UubmV3KCJSR0JBIiwgKENPVkVSX1csIENPVkVSX0gpLCAoMCwgMCwgMCwgMCkpCiAgICBkcmF3X292ZXJsYXkgPSBJbWFnZURyYXcuRHJhdyhvdmVybGF5KQoKICAgICMgQm90dG9tIGRhcmsgZ3JhZGllbnQgKGNo4buXIMSR4buDIHRpdGxlKQogICAgZm9yIHkgaW4gcmFuZ2UoQ09WRVJfSCAvLyAyLCBDT1ZFUl9IKToKICAgICAgICBhbHBoYSA9IGludCgxODAgKiAoeSAtIENPVkVSX0ggLy8gMikgLyAoQ09WRVJfSCAvLyAyKSkKICAgICAgICBkcmF3X292ZXJsYXkubGluZShbKDAsIHkpLCAoQ09WRVJfVywgeSldLCBmaWxsPSgwLCAwLCAwLCBhbHBoYSkpCgogICAgIyBUb3AgZGFyayBvdmVybGF5IG5o4bq5CiAgICBmb3IgeSBpbiByYW5nZSgwLCBDT1ZFUl9IIC8vIDQpOgogICAgICAgIGFscGhhID0gaW50KDgwICogKDEgLSB5IC8gKENPVkVSX0ggLy8gNCkpKQogICAgICAgIGRyYXdfb3ZlcmxheS5saW5lKFsoMCwgeSksIChDT1ZFUl9XLCB5KV0sIGZpbGw9KDAsIDAsIDAsIGFscGhhKSkKCiAgICBpbWcgPSBpbWcuY29udmVydCgiUkdCQSIpCiAgICBpbWcgPSBJbWFnZS5hbHBoYV9jb21wb3NpdGUoaW1nLCBvdmVybGF5KS5jb252ZXJ0KCJSR0IiKQoKICAgIGRyYXcgPSBJbWFnZURyYXcuRHJhdyhpbWcpCiAgICBtYXJnaW4gPSA4MAoKICAgICMg4pSA4pSAIE5pY2hlIGJhZGdlICh0b3AgbGVmdCkg4pSA4pSACiAgICBiYWRnZV9mb250ID0gZ2V0X2ZvbnQoMzYpCiAgICBiYWRnZV90ZXh0ID0gbmljaGUudXBwZXIoKQogICAgZHJhdy5yZWN0YW5nbGUoW21hcmdpbiwgODAsIG1hcmdpbiArIGxlbihiYWRnZV90ZXh0KSAqIDIyICsgMzAsIDEzMF0sIGZpbGw9KDI1NSwgMjU1LCAyNTUsIDE4MCkpCiAgICBkcmF3LnRleHQoKG1hcmdpbiArIDE1LCA4OCksIGJhZGdlX3RleHQsIGZvbnQ9YmFkZ2VfZm9udCwgZmlsbD0oMjAsIDIwLCAyMCkpCgogICAgIyDilIDilIAgVGl0bGUgKGJpZywgYm90dG9tIGhhbGYpIOKUgOKUgAogICAgdGl0bGVfZm9udCA9IGdldF9mb250KDEyMCwgYm9sZD1UcnVlKQogICAgdGl0bGVfd29yZHMgPSB0aXRsZS5zcGxpdCgpCiAgICAjIFdyYXAgdGl0bGUgbWFudWFsbHkKICAgIGxpbmVzLCBjdXJyZW50ID0gW10sICIiCiAgICBmb3Igd29yZCBpbiB0aXRsZV93b3JkczoKICAgICAgICB0ZXN0ID0gKGN1cnJlbnQgKyAiICIgKyB3b3JkKS5zdHJpcCgpCiAgICAgICAgYmJveCA9IGRyYXcudGV4dGJib3goKDAsIDApLCB0ZXN0LCBmb250PXRpdGxlX2ZvbnQpCiAgICAgICAgaWYgYmJveFsyXSA+IENPVkVSX1cgLSBtYXJnaW4gKiAyOgogICAgICAgICAgICBpZiBjdXJyZW50OgogICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKGN1cnJlbnQpCiAgICAgICAgICAgIGN1cnJlbnQgPSB3b3JkCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY3VycmVudCA9IHRlc3QKICAgIGlmIGN1cnJlbnQ6CiAgICAgICAgbGluZXMuYXBwZW5kKGN1cnJlbnQpCgogICAgdGl0bGVfYmxvY2tfaCA9IGxlbihsaW5lcykgKiAxNDAKICAgIHRpdGxlX3kgPSBDT1ZFUl9IIC0gdGl0bGVfYmxvY2tfaCAtIDI4MCAgIyBib3R0b20gYXJlYQoKICAgIGZvciBsaW5lIGluIGxpbmVzOgogICAgICAgICMgU2hhZG93CiAgICAgICAgZHJhdy50ZXh0KChtYXJnaW4gKyA0LCB0aXRsZV95ICsgNCksIGxpbmUsIGZvbnQ9dGl0bGVfZm9udCwgZmlsbD0oMCwgMCwgMCwgMTgwKSkKICAgICAgICBkcmF3LnRleHQoKG1hcmdpbiwgdGl0bGVfeSksIGxpbmUsIGZvbnQ9dGl0bGVfZm9udCwgZmlsbD0oMjU1LCAyNTUsIDI1NSkpCiAgICAgICAgdGl0bGVfeSArPSAxNDAKCiAgICAjIOKUgOKUgCBTdWJ0aXRsZSDilIDilIAKICAgIGlmIHN1YnRpdGxlOgogICAgICAgIHN1Yl9mb250ID0gZ2V0X2ZvbnQoNTIpCiAgICAgICAgZHJhdy50ZXh0KChtYXJnaW4sIHRpdGxlX3kgKyAyMCksIHN1YnRpdGxlLCBmb250PXN1Yl9mb250LCBmaWxsPSgyMjAsIDIyMCwgMjAwKSkKICAgICAgICB0aXRsZV95ICs9IDcwCgogICAgIyDilIDilIAgRGl2aWRlciBsaW5lIOKUgOKUgAogICAgZHJhdy5yZWN0YW5nbGUoW21hcmdpbiwgdGl0bGVfeSArIDQwLCBtYXJnaW4gKyAxMDAsIHRpdGxlX3kgKyA0Nl0sIGZpbGw9KDI1NSwgMjAwLCA1MCkpCgogICAgIyDilIDilIAgQXV0aG9yIOKUgOKUgAogICAgYXV0aF9mb250ID0gZ2V0X2ZvbnQoNTApCiAgICBkcmF3LnRleHQoKG1hcmdpbiwgdGl0bGVfeSArIDYwKSwgZiJieSB7YXV0aG9yfSIsIGZvbnQ9YXV0aF9mb250LCBmaWxsPSgyMDAsIDIwMCwgMjAwKSkKCiAgICByZXR1cm4gaW1nCgoKZGVmIG1ha2VfY292ZXIoY29uZmlnOiBkaWN0KSAtPiBQYXRoIHwgTm9uZToKICAgICIiIk1haW4gZnVuY3Rpb246IHThuqFvIGLDrGEgc8OhY2ggdsOgIGzGsHUgZmlsZSIiIgogICAgdGl0bGUgICAgPSBjb25maWcuZ2V0KCJ0aXRsZSIsICJVbnRpdGxlZCIpCiAgICBzdWJ0aXRsZSA9IGNvbmZpZy5nZXQoInN1YnRpdGxlIiwgIiIpCiAgICBhdXRob3IgICA9IGNvbmZpZy5nZXQoImF1dGhvciIsICJVbmtub3duIEF1dGhvciIpCiAgICBuaWNoZSAgICA9IGNvbmZpZy5nZXQoIm5pY2hlIiwgIlNlbGYtaGVscCIpCgogICAgaWYgbm90IFBJTF9PSzoKICAgICAgICBsb2coIuKaoCBQaWxsb3cgbm90IGluc3RhbGxlZCDigJQgc2tpcHBpbmcgY292ZXIgZ2VuZXJhdGlvbiIpCiAgICAgICAgcmV0dXJuIE5vbmUKCiAgICBsb2coZiLwn46oIEdlbmVyYXRpbmcgY292ZXIgZm9yOiB7dGl0bGV9IikKICAgIG91dF9wYXRoID0gT1VUUFVUX0RJUiAvIGYie3RpdGxlfV9jb3Zlci5qcGciCgogICAgIyBTdGVwIDE6IEdldCBjb3ZlciBhcnQgZGlyZWN0aW9uIGZyb20gQ2xhdWRlIChzdHlsZSByZWZlcmVuY2UpCiAgICBsb2coIiAg4oaSIEFza2luZyBDbGF1ZGUgZm9yIGNvdmVyIGFydCBwcm9tcHQuLi4iKQogICAgdHJ5OgogICAgICAgIGltZ19wcm9tcHQgPSBnZW5lcmF0ZV9jb3Zlcl9wcm9tcHQodGl0bGUsIG5pY2hlKQogICAgICAgIGxvZyhmIiAgUHJvbXB0OiB7aW1nX3Byb21wdFs6ODBdfS4uLiIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgbG9nKGYiICDimqAgUHJvbXB0IGdlbmVyYXRpb24gZmFpbGVkOiB7ZX0iKQogICAgICAgIGltZ19wcm9tcHQgPSBmIlByb2Zlc3Npb25hbCB7bmljaGV9IGJvb2sgY292ZXIgYmFja2dyb3VuZCwgbWluaW1hbCwgY2luZW1hdGljIgoKICAgICMgU3RlcCAyOiBCYWNrZ3JvdW5kIOKAlCBQaWxsb3cgZ3JhZGllbnQgdGhlbyBuaWNoZQogICAgbG9nKCIgIOKGkiBDcmVhdGluZyBncmFkaWVudCBiYWNrZ3JvdW5kLi4uIikKICAgIGJnX2ltZyA9IGNyZWF0ZV9ncmFkaWVudF9iYWNrZ3JvdW5kKG5pY2hlKQoKICAgICMgU3RlcCAzOiBPdmVybGF5IHRleHQKICAgIGxvZygiICDihpIgQWRkaW5nIHRpdGxlICYgYXV0aG9yIG92ZXJsYXkuLi4iKQogICAgZmluYWwgPSBvdmVybGF5X3RleHQoYmdfaW1nLCB0aXRsZSwgc3VidGl0bGUsIGF1dGhvciwgbmljaGUpCgogICAgIyBTdGVwIDQ6IFNhdmUKICAgIGZpbmFsLnNhdmUoc3RyKG91dF9wYXRoKSwgIkpQRUciLCBxdWFsaXR5PTk1KQogICAgbG9nKGYi4pyTIENvdmVyIHNhdmVkOiB7b3V0X3BhdGh9ICh7Q09WRVJfV33Dl3tDT1ZFUl9IfXB4KSIpCiAgICByZXR1cm4gb3V0X3BhdGgK
+"""
+cover_generator.py
+Tự động tạo bìa sách đẹp:
+1. Claude tạo prompt mô tả hình ảnh phù hợp với niche (tham khảo style)
+2. Pillow tạo nền gradient theo niche
+   (trước đây dùng Imagen/Gemini sinh ảnh nền — đã bỏ khi chuyển hẳn sang
+   Claude API, vì Claude không có tính năng sinh ảnh; nền gradient là
+   đường chuẩn hiện tại)
+3. Pillow overlay title + author lên ảnh → bìa hoàn chỉnh
+"""
+
+import os, requests, textwrap
+from pathlib import Path
+from datetime import datetime
+
+try:
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+    PIL_OK = True
+except ImportError:
+    PIL_OK = False
+
+CLAUDE_KEY   = os.environ.get("ANTHROPIC_API_KEY", "")
+CLAUDE_MODEL = "claude-sonnet-4-6"
+OUTPUT_DIR = Path(__file__).parent.parent / "outputs"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+# KDP ebook cover: 2560×1600 px (1.6:1 ratio) — Amazon recommended
+COVER_W, COVER_H = 1600, 2560
+
+NICHE_STYLE = {
+    "Self-help":    "warm golden sunrise light, clean minimal, soft bokeh, inspirational, professional book cover background",
+    "Business":     "dark navy blue, geometric patterns, corporate minimal, sharp lines, premium texture",
+    "Finance":      "deep green with gold accents, subtle dollar/growth motifs, luxury minimal",
+    "Health":       "fresh green nature, clean white space, calm wellness spa atmosphere",
+    "How-to":       "bright clean workspace, tools or hands working, clear focused composition",
+    "default":      "abstract professional gradient, clean minimal, book cover background",
+}
+
+
+def log(msg):
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def generate_cover_prompt(title: str, niche: str) -> str:
+    """Dùng Claude để tạo prompt mô tả bìa (dùng làm tham khảo style cho bìa)"""
+    style = NICHE_STYLE.get(niche, NICHE_STYLE["default"])
+    prompt = f"""Create a detailed image generation prompt for a professional book cover background.
+Book title: "{title}"
+Genre/niche: {niche}
+Style reference: {style}
+
+Requirements:
+- NO text in the image
+- Full bleed background only (no borders)
+- Cinematic lighting
+- Premium, publishable quality
+- Suitable as background for white text overlay
+
+Return ONLY the image prompt, max 100 words, no explanation."""
+
+    r = requests.post(
+        "https://api.anthropic.com/v1/messages",
+        headers={
+            "x-api-key": CLAUDE_KEY,
+            "anthropic-version": "2023-06-01",
+            "content-type": "application/json",
+        },
+        json={"model": CLAUDE_MODEL, "max_tokens": 300, "temperature": 0.9,
+              "messages": [{"role": "user", "content": prompt}]},
+        timeout=30
+    )
+    r.raise_for_status()
+    return r.json()["content"][0]["text"].strip()
+
+
+def create_gradient_background(niche: str) -> Image.Image:
+    """Tạo gradient nền theo niche (đường chuẩn cho bìa hiện tại)"""
+    img = Image.new("RGB", (COVER_W, COVER_H))
+    draw = ImageDraw.Draw(img)
+
+    gradients = {
+        "Self-help":  [(255, 180, 50),  (200, 80, 20)],
+        "Business":   [(15, 25, 60),    (40, 80, 160)],
+        "Finance":    [(10, 50, 30),    (30, 120, 60)],
+        "Health":     [(40, 160, 100),  (20, 80, 60)],
+        "How-to":     [(50, 120, 200),  (20, 60, 140)],
+        "default":    [(30, 30, 60),    (80, 40, 120)],
+    }
+    c1, c2 = gradients.get(niche, gradients["default"])
+
+    for y in range(COVER_H):
+        t = y / COVER_H
+        r = int(c1[0] + (c2[0] - c1[0]) * t)
+        g = int(c1[1] + (c2[1] - c1[1]) * t)
+        b = int(c1[2] + (c2[2] - c1[2]) * t)
+        draw.line([(0, y), (COVER_W, y)], fill=(r, g, b))
+
+    return img
+
+
+def get_font(size: int, bold: bool = False):
+    """Lấy font — fallback về default nếu không có font file"""
+    font_paths = [
+        f"/usr/share/fonts/truetype/liberation/LiberationSans-{'Bold' if bold else 'Regular'}.ttf",
+        f"/usr/share/fonts/truetype/dejavu/DejaVuSans-{'Bold' if bold else ''}.ttf",
+        "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+    ]
+    for path in font_paths:
+        if Path(path).exists():
+            try:
+                return ImageFont.truetype(path, size)
+            except Exception:
+                continue
+    return ImageFont.load_default()
+
+
+def overlay_text(img: Image.Image, title: str, subtitle: str, author: str, niche: str) -> Image.Image:
+    """Overlay title + author lên ảnh theo KDP layout đẹp"""
+    img = img.resize((COVER_W, COVER_H), Image.LANCZOS)
+
+    # Darkened overlay để chữ dễ đọc
+    overlay = Image.new("RGBA", (COVER_W, COVER_H), (0, 0, 0, 0))
+    draw_overlay = ImageDraw.Draw(overlay)
+
+    # Bottom dark gradient (chỗ để title)
+    for y in range(COVER_H // 2, COVER_H):
+        alpha = int(180 * (y - COVER_H // 2) / (COVER_H // 2))
+        draw_overlay.line([(0, y), (COVER_W, y)], fill=(0, 0, 0, alpha))
+
+    # Top dark overlay nhẹ
+    for y in range(0, COVER_H // 4):
+        alpha = int(80 * (1 - y / (COVER_H // 4)))
+        draw_overlay.line([(0, y), (COVER_W, y)], fill=(0, 0, 0, alpha))
+
+    img = img.convert("RGBA")
+    img = Image.alpha_composite(img, overlay).convert("RGB")
+
+    draw = ImageDraw.Draw(img)
+    margin = 80
+
+    # ── Niche badge (top left) ──
+    badge_font = get_font(36)
+    badge_text = niche.upper()
+    draw.rectangle([margin, 80, margin + len(badge_text) * 22 + 30, 130], fill=(255, 255, 255, 180))
+    draw.text((margin + 15, 88), badge_text, font=badge_font, fill=(20, 20, 20))
+
+    # ── Title (big, bottom half) ──
+    title_font = get_font(120, bold=True)
+    title_words = title.split()
+    # Wrap title manually
+    lines, current = [], ""
+    for word in title_words:
+        test = (current + " " + word).strip()
+        bbox = draw.textbbox((0, 0), test, font=title_font)
+        if bbox[2] > COVER_W - margin * 2:
+            if current:
+                lines.append(current)
+            current = word
+        else:
+            current = test
+    if current:
+        lines.append(current)
+
+    title_block_h = len(lines) * 140
+    title_y = COVER_H - title_block_h - 280  # bottom area
+
+    for line in lines:
+        # Shadow
+        draw.text((margin + 4, title_y + 4), line, font=title_font, fill=(0, 0, 0, 180))
+        draw.text((margin, title_y), line, font=title_font, fill=(255, 255, 255))
+        title_y += 140
+
+    # ── Subtitle ──
+    if subtitle:
+        sub_font = get_font(52)
+        draw.text((margin, title_y + 20), subtitle, font=sub_font, fill=(220, 220, 200))
+        title_y += 70
+
+    # ── Divider line ──
+    draw.rectangle([margin, title_y + 40, margin + 100, title_y + 46], fill=(255, 200, 50))
+
+    # ── Author ──
+    auth_font = get_font(50)
+    draw.text((margin, title_y + 60), f"by {author}", font=auth_font, fill=(200, 200, 200))
+
+    return img
+
+
+def make_cover(config: dict) -> Path | None:
+    """Main function: tạo bìa sách và lưu file"""
+    title    = config.get("title", "Untitled")
+    subtitle = config.get("subtitle", "")
+    author   = config.get("author", "Unknown Author")
+    niche    = config.get("niche", "Self-help")
+
+    if not PIL_OK:
+        log("⚠ Pillow not installed — skipping cover generation")
+        return None
+
+    log(f"🎨 Generating cover for: {title}")
+    out_path = OUTPUT_DIR / f"{title}_cover.jpg"
+
+    # Step 1: Get cover art direction from Claude (style reference)
+    log("  → Asking Claude for cover art prompt...")
+    try:
+        img_prompt = generate_cover_prompt(title, niche)
+        log(f"  Prompt: {img_prompt[:80]}...")
+    except Exception as e:
+        log(f"  ⚠ Prompt generation failed: {e}")
+        img_prompt = f"Professional {niche} book cover background, minimal, cinematic"
+
+    # Step 2: Background — Pillow gradient theo niche
+    log("  → Creating gradient background...")
+    bg_img = create_gradient_background(niche)
+
+    # Step 3: Overlay text
+    log("  → Adding title & author overlay...")
+    final = overlay_text(bg_img, title, subtitle, author, niche)
+
+    # Step 4: Save
+    final.save(str(out_path), "JPEG", quality=95)
+    log(f"✓ Cover saved: {out_path} ({COVER_W}×{COVER_H}px)")
+    return out_path
