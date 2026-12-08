@@ -1,1 +1,36 @@
-IyDwn5SRIEjGsOG7m25nIGThuqtuIGzhuqV5IEFQSSBLZXlzCgojIyAxLiBBTlRIUk9QSUNfQVBJX0tFWSDinIUgKELhuq90IGJ14buZYyDigJQgQ8OzIHBow60sIH4kNSB0aOG7rSBuZ2hp4buHbSkKUGlwZWxpbmUgY2jhuqF5IDEwMCUgYuG6sW5nIENsYXVkZSBBUEkgKMSRw6MgYuG7jyBHZW1pbmkgdOG7qyAyMDI2LTEyLTA3KS4KMS4gVsOgbzogaHR0cHM6Ly9jb25zb2xlLmFudGhyb3BpYy5jb20KMi4gQuG6pW0gKipBUEkgS2V5cyoqIOKGkiAqKkNyZWF0ZSBLZXkqKgozLiBDb3B5IGNodeG7l2kgYuG6r3QgxJHhuqd1IGLhurFuZyBgc2stYW50LS4uLmAKTMawdSDDvTogxJHDonkgbMOgIEFQSSBrZXkgcmnDqm5nIOG7nyBBbnRocm9waWMgQ29uc29sZSAoa2jDoWMgdMOgaSBraG/huqNuIGNoYXQgY2xhdWRlLmFpKTsKY8OzIHRo4buDIGPhuqduIG7huqFwIGNyZWRpdCB0cm9uZyBt4bulYyBCaWxsaW5nIHRow6wga2V5IG3hu5tpIGfhu41pIMSRxrDhu6NjLgoKIyMgMi4gR0lUSFVCX1RPS0VOIChDaG8gVGVsZWdyYW0gQm90KQoxLiBWw6BvOiBodHRwczovL2dpdGh1Yi5jb20vc2V0dGluZ3MvdG9rZW5zCjIuICoqR2VuZXJhdGUgbmV3IHRva2VuIChjbGFzc2ljKSoqCjMuIENo4buNbiBzY29wZTogYHJlcG9gICh0b8OgbiBi4buZKQo0LiBDb3B5IGNodeG7l2kgYuG6r3QgxJHhuqd1IGLhurFuZyBgZ2hwXy4uLmAKCiMjIDMuIFRFTEVHUkFNX0JPVF9UT0tFTgoxLiBOaOG6r24gQEJvdEZhdGhlciB0csOqbiBUZWxlZ3JhbQoyLiBHw7UgYC9uZXdib3RgIOKGkiDEkeG6t3QgdMOqbiBib3QKMy4gQ29weSB0b2tlbiAoZOG6oW5nOiBgMTIzNDU2OkFCQy1kZWYuLi5gKQoKIyMgNC4gVEVMRUdSQU1fQ0hBVF9JRAoxLiBOaOG6r24gQHVzZXJpbmZvYm90IHRyw6puIFRlbGVncmFtCjIuIE7DsyBz4bq9IHJlcGx5IHPhu5EgSUQgY+G7p2EgYuG6oW4gKGThuqFuZzogYDEyMzQ1Njc4OWApCgojIyA1LiBDw6FjIGtleSB0w7l5IGNo4buNbiAodGjDqm0gc2F1IGtoaSBjw7Mgc2FsZSkKLSAqKkdVTVJPQUQqKjogZ3Vtcm9hZC5jb20g4oaSIFNldHRpbmdzIOKGkiBBZHZhbmNlZCDihpIgQXBwbGljYXRpb24gSUQKLSAqKlBBWUhJUCoqOiBwYXloaXAuY29tIOKGkiBBY2NvdW50IOKGkiBBUEkgS2V5Ci0gKipCRUFDT05TKio6IGJlYWNvbnMuYWkg4oaSIFNldHRpbmdzIOKGkiBJbnRlZ3JhdGlvbnMg4oaSIEFQSQotICoqRkJfUEFHRV9UT0tFTioqOiBkZXZlbG9wZXJzLmZhY2Vib29rLmNvbSDihpIgQXBwIOKGkiBHcmFwaCBBUEkgRXhwbG9yZXIKCiMjIEPDoWNoIHRow6ptIHbDoG8gR2l0SHViCjEuIFbDoG8gcmVwbyBHaXRIdWIgY+G7p2EgYuG6oW4KMi4gKipTZXR0aW5ncyoqIOKGkiAqKlNlY3JldHMgYW5kIHZhcmlhYmxlcyoqIOKGkiAqKkFjdGlvbnMqKgozLiBC4bqlbSAqKk5ldyByZXBvc2l0b3J5IHNlY3JldCoqCjQuIMSQaeG7gW4gdMOqbiAodsOtIGThu6UgYEFOVEhST1BJQ19BUElfS0VZYCkgdsOgIHZhbHVlIOKGkiBTYXZlCg==
+# 🔑 Hướng dẫn lấy API Keys
+
+## 1. ANTHROPIC_API_KEY ✅ (Bắt buộc — Có phí, ~$5 thử nghiệm)
+Pipeline chạy 100% bằng Claude API (đã bỏ Gemini từ 2026-12-07).
+1. Vào: https://console.anthropic.com
+2. Bấm **API Keys** → **Create Key**
+3. Copy chuỗi bắt đầu bằng `sk-ant-...`
+Lưu ý: đây là API key riêng ở Anthropic Console (khác tài khoản chat claude.ai);
+có thể cần nạp credit trong mục Billing thì key mới gọi được.
+
+## 2. GITHUB_TOKEN (Cho Telegram Bot)
+1. Vào: https://github.com/settings/tokens
+2. **Generate new token (classic)**
+3. Chọn scope: `repo` (toàn bộ)
+4. Copy chuỗi bắt đầu bằng `ghp_...`
+
+## 3. TELEGRAM_BOT_TOKEN
+1. Nhắn @BotFather trên Telegram
+2. Gõ `/newbot` → đặt tên bot
+3. Copy token (dạng: `123456:ABC-def...`)
+
+## 4. TELEGRAM_CHAT_ID
+1. Nhắn @userinfobot trên Telegram
+2. Nó sẽ reply số ID của bạn (dạng: `123456789`)
+
+## 5. Các key tùy chọn (thêm sau khi có sale)
+- **GUMROAD**: gumroad.com → Settings → Advanced → Application ID
+- **PAYHIP**: payhip.com → Account → API Key
+- **BEACONS**: beacons.ai → Settings → Integrations → API
+- **FB_PAGE_TOKEN**: developers.facebook.com → App → Graph API Explorer
+
+## Cách thêm vào GitHub
+1. Vào repo GitHub của bạn
+2. **Settings** → **Secrets and variables** → **Actions**
+3. Bấm **New repository secret**
+4. Điền tên (ví dụ `ANTHROPIC_API_KEY`) và value → Save
